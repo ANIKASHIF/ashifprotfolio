@@ -1,0 +1,11 @@
+{
+  "name": "ashifur-portfolio",
+  "version": "1.0.0",
+  "description": "AI Engineer Portfolio",
+  "scripts": {
+    "dev": "npx serve .",
+    "start": "npx serve ."
+  },
+  "author": "Md. Ashifur Rahman",
+  "license": "MIT"
+}
